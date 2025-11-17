@@ -1,0 +1,289 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: teal;
+  color: #333;
+}
+
+header {
+  background: cyan;
+  padding: 20px 16px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #5b1f1f;
+}
+
+nav {
+  text-align: center;
+  margin: 12px 0;
+}
+
+nav a {
+  margin: 0 8px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+main {
+  max-width: 900px;
+  margin: 18px auto;
+  padding: 0 16px 40px;
+}
+
+.intro {
+  text-align: center;
+  padding: 16px;
+  background: rgba(255,255,255,0.7);
+  background-color: white;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+}
+
+.card {
+  position: relative;
+  background-color: white;
+  width: 260px; /* Ancho de la tarjeta */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  overflow: hidden;
+  text-align: center;
+  margin: 0 7px 14px;
+}
+
+.card .content {
+  padding: 12px;
+}
+
+.card h3 {
+  margin: 6px 0;
+  font-size: 18px;
+  color: #5b2b2b;
+}
+
+.card p {
+  margin: 6px 0 12px;
+  font-size: 14px;
+  color: #555;
+}
+
+.card button {
+  background: teal;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 18px 8px;
+  background-color: cyan;
+  color: #6a2a2a;
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .cards {
+    gap: 10px;
+  }
+  .card {
+    width: 46%; /* Ajuste para que quepan dos tarjetas en pantallas pequeñas */
+    margin: 0 5px 10px;
+  }
+}
+@media (max-width: 380px) {
+  .card { width: 90%; } /* Una tarjeta por línea en pantallas muy pequeñas */
+  header h1 { font-size: 22px; }
+}
+
+.contact-form {
+  max-width: 560px;
+  margin: 12px auto;
+  background-color: cyan;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: left;
+}
+.contact-form label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+  color: #333;
+}
+#nombre{
+  background-color: white;
+}
+.contact-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0 12px 0;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color:white;
+
+}
+.contact-form button {
+  background-color: teal;
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:6px;
+  cursor:pointer;
+  display: block;
+  margin-top: 10px;
+}
+
+/* --- ESTILOS DEL CARRUSEL --- */
+
+.carousel-container {
+  position: relative;
+  width: 100%; /* Ocupa el ancho disponible de la tarjeta */
+  height: 170px; /* Altura fija para el carrusel */
+  overflow: hidden; /* Oculta las imágenes que no están visibles */
+  border-radius: 10px 10px 0 0; /* Bordes redondeados en la parte superior */
+}
+
+.carousel-wrapper {
+  animation: autoSlide 16s infinite; /* 12s para 3 imágenes, 4s por imagen */
+}
+
+.carousel-container:hover .carousel-wrapper {
+  animation-play-state: paused; /* Pausa la animación al pasar el ratón */
+}
+
+.carousel {
+  display: flex; /* Para que las imágenes se coloquen en fila */
+  width: 400%; 
+  height: 100%;
+  transition: transform 0.5s ease-in-out; 
+}
+
+.carousel img {
+  width: 25%; /* Cada imagen ocupa el 25% del ancho del .carousel-container */
+  height: 100%;
+  object-fit: cover; /* Ajusta la imagen para cubrir el espacio sin distorsión */
+  flex-shrink: 0; /* Evita que las imágenes se encojan */
+}
+
+/* Definición de la animación de deslizamiento automático */
+@keyframes autoSlide {
+  0%   { transform: translateX(0%); }     /* Foto 1 */
+  18.75% { transform: translateX(0%); }   /* Salta a Foto 2 */
+  
+  25%  { transform: translateX(-100%); }  /* Se Queda en Foto 2 */
+  43.75% { transform: translateX(-100%); }/* Salta a Foto 3 */
+  
+  50%  { transform: translateX(-200%); }  /* Se Queda en Foto 3 */
+  68.75% { transform: translateX(-200%); }/* Salta a Foto 4 */
+  
+  75%  { transform: translateX(-300%); }  /* Se Queda en Foto 4 */
+  93.75% { transform: translateX(-300%); }/* Salta a Foto 1 */
+  
+  100% { transform: translateX(0%); }     /* Vuelve al inicio */
+}
+.promo-cards { 
+  margin-top: 16px; 
+}
+.promo-cards .card {
+  width: 260px;
+}
+/* Menú móvil */
+.nav-mobile {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 250px;
+  height: 100vh;
+  background: teal;
+  padding: 80px 20px 20px;
+  transition: left 0.3s ease;
+  z-index: 999;
+  box-shadow: 4px 0 12px rgba(0,0,0,0.2);
+}
+
+.nav-mobile.active {
+  left: 0;
+}
+
+.nav-mobile a {
+  display: block;
+  color: black;
+  font-weight: bold;
+  padding: 14px 0;
+  text-decoration: none;
+  font-size: 18px;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+
+.nav-mobile a:hover {
+  color: black;
+  background: rgba(255,255,255,0.2);
+  border-radius: 8px;
+  padding-left: 10px;
+}
+
+/* Icono de hamburguesa */
+.menu-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 30px;
+  cursor: pointer;
+  z-index: 1000;
+  display: none;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 100%;
+  height: 4px;
+  background: white;
+  margin: 6px 0;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+.menu-toggle.active span:nth-child(1) {
+  transform: rotate(45deg) translate(8px, 8px);
+}
+
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(8px, -8px);
+}
+
+/* Mostrar icono solo en pantallas pequeñas */
+@media (max-width: 768px) {
+  .nav-desktop {
+    display: none;
+  }
+  .menu-toggle {
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 22px;
+    padding-right: 60px;
+  }
+}

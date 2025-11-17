@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Heladeria Frío Urbano</title>
+  <meta name="description" content="Los mejores helados de Bolivia están aquí en: Frío Urbano." />
+  <link rel="stylesheet" href="pagina.css" />
+</head>
+<body>
+  <header>
+    <h1>Heladería Frío Urbano</h1>
+    <nav>
+      <a href="#sabores">Sabores</a>
+      <a href="#promos">Promociones</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <!-- ICONO DE MENÚ -->
+    <div class="menu-toggle" id="menuToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <!-- MENÚ MÓVIL -->
+    <nav class="nav-mobile" id="navMobile">
+      <a href="#sabores">Sabores</a>
+      <a href="#promos">Promociones</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Bienvenido</h2>
+      <p>Los mejores helados artesanales, hechos con ingredientes naturales.</p>
+    </section>
+
+    <section id="sabores">
+      <h2 style="text-align:center; color:black;">Nuestros Sabores</h2>
+      <div class="cards">
+        <!-- VAINILLA -->
+        <div class="card">
+          <div class="carousel-container" aria-label="Galería de Vainilla">
+            <div class="carousel-wrapper">
+              <div class="carousel">
+                <img src="vainilla.jpg" alt="Helado de Vainilla 1">
+                <img src="vainilla2.jpg" alt="Helado de Vainilla 2">
+                <img src="vainilla.jpg" alt="Helado de Vainilla 1">
+                <img src="vainilla2.jpg" alt="Helado de Vainilla 2">
+              </div>
+            </div>
+          </div>
+          <div class="content">
+            <h3>Vainilla Clásica</h3>
+            <p>Sabor suave y cremoso.</p>
+            <button onclick="alert('Vainilla Clásica añadido al carrito.');">Agregar</button>
+          </div>
+        </div>
+
+        <!-- CHOCOLATE -->
+        <div class="card">
+          <div class="carousel-container" aria-label="Galería de Chocolate">
+            <div class="carousel-wrapper">
+              <div class="carousel">
+                <img src="choco.jpg" alt="Helado de Chocolate 1">
+                <img src="choco2.jpg" alt="Helado de Chocolate 2">
+                <img src="choco3.jpg" alt="Helado de Chocolate 3">
+                <img src="choco4.jpg" alt="Helado de Chocolate 4">
+              </div>
+            </div>
+          </div>
+          <div class="content">
+            <h3>Chocolate Intenso</h3>
+            <p>Con cacao puro.</p>
+            <button onclick="alert('Chocolate Intenso añadido al carrito.');">Agregar</button>
+          </div>
+        </div>
+
+        <!-- FRESA -->
+        <div class="card">
+          <div class="carousel-container" aria-label="Galería de Fresa">
+            <div class="carousel-wrapper">
+              <div class="carousel">
+                <img src="fresa.jpg" alt="Helado de Fresa 1">
+                <img src="fresa2.jpg" alt="Helado de Fresa 2">
+                <img src="fresa3.jpg" alt="Helado de Fresa 3">
+                <img src="fresa4.jpg" alt="Helado de Fresa 4">
+              </div>
+            </div>
+          </div>
+          <div class="content">
+            <h3>Fresa Natural</h3>
+            <p>Con trozos de fresa.</p>
+            <button onclick="alert('Fresa Natural añadido al carrito.');">Agregar</button>
+          </div>
+        </div>
+
+        <!-- OREO -->
+        <div class="card">
+          <div class="carousel-container" aria-label="Galería de Oreo">
+            <div class="carousel-wrapper">
+              <div class="carousel">
+                <img src="oreo.jpg" alt="Helado de Oreo 1">
+                <img src="oreo2.jpg" alt="Helado de Oreo 2">
+                <img src="oreo3.jpg" alt="Helado de Oreo 3">
+                <img src="oreo4.jpg" alt="Helado de Oreo 4">
+              </div>
+            </div>
+          </div>
+          <div class="content">
+            <h3>Oreo con chispas</h3>
+            <p>Golden y Frutilla.</p>
+            <button onclick="alert('Oreo con chispas añadido al carrito.');">Agregar</button>
+          </div>
+        </div>
+
+        <!-- MANGO -->
+        <div class="card">
+          <div class="carousel-container" aria-label="Galería de Mango">
+            <div class="carousel-wrapper">
+              <div class="carousel">
+                <img src="mango.jpg" alt="Helado de Mango 1">
+                <img src="mango2.jpg" alt="Helado de Mango 2">
+                <img src="mango3.jpg" alt="Helado de Mango 3">
+                <img src="mango4.jpg" alt="Helado de Mango 4">
+              </div>
+            </div>
+          </div>
+          <div class="content">
+            <h3>Mango Natural</h3>
+            <p>Lo más dulce.</p>
+            <button onclick="alert('Mango natural añadido al carrito.');">Agregar</button>
+          </div>
+        </div>
+
+        <!-- LIMÓN -->
+        <div class="card">
+          <div class="carousel-container" aria-label="Galería de Limón">
+            <div class="carousel-wrapper">
+              <div class="carousel">
+                <img src="limon.jpg" alt="Helado de Limón 1">
+                <img src="limon2.jpg" alt="Helado de Limón 2">
+                <img src="limon3.jpg" alt="Helado de Limón 3">
+                <img src="limon4.jpg" alt="Helado de Limón 4">
+              </div>
+            </div>
+          </div>
+          <div class="content">
+            <h3>Limón Sorbete</h3>
+            <p>Refrescante y ligero.</p>
+            <button onclick="alert('Limón Sorbete añadido al carrito.');">Agregar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="promos">
+  <h2 style="text-align:center; color:black">Promociones Especiales</h2>
+  <div class="cards promo-cards">
+    <!-- Promo 1 -->
+    <div class="card">
+      <img src="dosuno.jpg" alt="2 x 1" style="width:100%; height:180px; object-fit:cover; border-radius:10px 10px 0 0;">
+      <div class="content">
+        <h3>2 x 1</h3>
+        <p>Cualquier sabor. ¡Solo hoy!</p>
+        <button onclick="alert('¡Promoción aplicada!')">Aprovechar</button>
+      </div>
+    </div>
+
+    <!-- Promo 2 -->
+    <div class="card">
+      <img src="combo.jpg" alt="Combo Familiar" style="width:100%; height:180px; object-fit:cover; border-radius:10px 10px 0 0;">
+      <div class="content">
+        <h3>Combo Familiar</h3>
+        <p>¡3 Helados y el 4 es gratis!</p>
+        <button onclick="alert('Combo añadido al carrito.')">Aprovechar</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section id="contacto" style="margin-top:22px;">
+      <h2 style="text-align:center; color:black;">Contacto</h2>
+      <form id="contactForm" class="contact-form">
+        <label for="nombre">Nombre:</label>
+        <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4" placeholder="¿Alguna consulta?"></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© Heladería Frío Urbano — Abierto todos los días</p>
+  </footer>
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMobile = document.getElementById('navMobile');
+
+    menuToggle.addEventListener('click', () => {
+      navMobile.classList.toggle('active');
+      menuToggle.classList.toggle('active');
+    });
+
+    // Cerrar menú al hacer clic en un enlace
+    navMobile.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMobile.classList.remove('active');
+        menuToggle.classList.remove('active');
+      });
+    });
+  </script>
+</body>
+</html>
